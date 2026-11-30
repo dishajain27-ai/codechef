@@ -1,5 +1,5 @@
 {
-  "total_solved": 124,
+  "total_solved": 125,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -124,7 +124,8 @@
     "EXPERT",
     "PALL01",
     "FOURTICKETS",
-    "MISSP"
+    "MISSP",
+    "WATERFILLING"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -999,6 +1000,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-11-30 16:15:09"
+    },
+    {
+      "code": "WATERFILLING",
+      "name": "Water Filling",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-11-30 22:25:03"
     }
   ]
 }
