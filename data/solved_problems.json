@@ -1,5 +1,5 @@
 {
-  "total_solved": 123,
+  "total_solved": 124,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -123,7 +123,8 @@
     "MUFFINS3",
     "EXPERT",
     "PALL01",
-    "FOURTICKETS"
+    "FOURTICKETS",
+    "MISSP"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -991,6 +992,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-11-29 13:50:19"
+    },
+    {
+      "code": "MISSP",
+      "name": "Chef and Dolls",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-30 16:15:09"
     }
   ]
 }
