@@ -1,5 +1,5 @@
 {
-  "total_solved": 126,
+  "total_solved": 127,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -126,7 +126,8 @@
     "FOURTICKETS",
     "MISSP",
     "WATERFILLING",
-    "CMASKS"
+    "CMASKS",
+    "MAXIMUMSUBS"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1015,6 +1016,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-01 04:17:23"
+    },
+    {
+      "code": "MAXIMUMSUBS",
+      "name": "Maximum Submissions",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-02 06:48:51"
     }
   ]
 }
