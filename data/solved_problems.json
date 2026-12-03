@@ -1,5 +1,5 @@
 {
-  "total_solved": 127,
+  "total_solved": 129,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -127,7 +127,9 @@
     "MISSP",
     "WATERFILLING",
     "CMASKS",
-    "MAXIMUMSUBS"
+    "MAXIMUMSUBS",
+    "FLOW010",
+    "PRB01"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1023,6 +1025,20 @@
       "status": "Accepted",
       "attempts": 2,
       "time": "2026-12-02 06:48:51"
+    },
+    {
+      "code": "FLOW010",
+      "name": "Id and Ship",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-03 04:22:27"
+    },
+    {
+      "code": "PRB01",
+      "name": "Primality Test",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-03 04:25:14"
     }
   ]
 }
