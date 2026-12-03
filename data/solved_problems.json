@@ -1,5 +1,5 @@
 {
-  "total_solved": 130,
+  "total_solved": 131,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -130,7 +130,8 @@
     "MAXIMUMSUBS",
     "FLOW010",
     "PRB01",
-    "TVDISC"
+    "TVDISC",
+    "SPECIALITY"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1047,6 +1048,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-03 11:22:35"
+    },
+    {
+      "code": "SPECIALITY",
+      "name": "Speciality",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-03 16:07:17"
     }
   ]
 }
