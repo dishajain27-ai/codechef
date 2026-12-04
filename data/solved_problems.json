@@ -1,5 +1,5 @@
 {
-  "total_solved": 131,
+  "total_solved": 132,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -131,7 +131,8 @@
     "FLOW010",
     "PRB01",
     "TVDISC",
-    "SPECIALITY"
+    "SPECIALITY",
+    "LARGESECOND"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1055,6 +1056,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-03 16:07:17"
+    },
+    {
+      "code": "LARGESECOND",
+      "name": "Largest and Second Largest",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-04 05:36:37"
     }
   ]
 }
