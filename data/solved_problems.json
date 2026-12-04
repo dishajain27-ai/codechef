@@ -1,5 +1,5 @@
 {
-  "total_solved": 132,
+  "total_solved": 134,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -132,7 +132,9 @@
     "PRB01",
     "TVDISC",
     "SPECIALITY",
-    "LARGESECOND"
+    "LARGESECOND",
+    "HEIGHTRATION",
+    "DISCUS"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1063,6 +1065,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-04 05:36:37"
+    },
+    {
+      "code": "HEIGHTRATION",
+      "name": "Height of Rationals",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-04 17:54:23"
+    },
+    {
+      "code": "DISCUS",
+      "name": "Discus Throw",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-04 17:56:53"
     }
   ]
 }
