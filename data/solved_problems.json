@@ -1,5 +1,5 @@
 {
-  "total_solved": 134,
+  "total_solved": 135,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -134,7 +134,8 @@
     "SPECIALITY",
     "LARGESECOND",
     "HEIGHTRATION",
-    "DISCUS"
+    "DISCUS",
+    "MVR"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1079,6 +1080,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-04 17:56:53"
+    },
+    {
+      "code": "MVR",
+      "name": "Messi vs Ronaldo",
+      "status": "Accepted",
+      "attempts": 3,
+      "time": "2026-12-05 00:18:19"
     }
   ]
 }
