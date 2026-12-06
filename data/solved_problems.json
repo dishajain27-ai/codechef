@@ -1,5 +1,5 @@
 {
-  "total_solved": 136,
+  "total_solved": 137,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -136,7 +136,8 @@
     "HEIGHTRATION",
     "DISCUS",
     "MVR",
-    "FAVOURITENUM"
+    "FAVOURITENUM",
+    "PARTY2"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1096,6 +1097,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-06 13:59:47"
+    },
+    {
+      "code": "PARTY2",
+      "name": "Chef gives Party",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-06 17:48:41"
     }
   ]
 }
