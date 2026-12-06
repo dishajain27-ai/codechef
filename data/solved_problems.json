@@ -1,5 +1,5 @@
 {
-  "total_solved": 135,
+  "total_solved": 136,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -135,12 +135,14 @@
     "LARGESECOND",
     "HEIGHTRATION",
     "DISCUS",
-    "MVR"
+    "MVR",
+    "FAVOURITENUM"
   ],
   "failed_codes": [
     "SEARCHINARR",
     "PRIZEPOOL",
-    "CNTWRD"
+    "CNTWRD",
+    "KITCHENCOST"
   ],
   "history": [
     {
@@ -1087,6 +1089,13 @@
       "status": "Accepted",
       "attempts": 3,
       "time": "2026-12-05 00:18:19"
+    },
+    {
+      "code": "FAVOURITENUM",
+      "name": "Favourite Numbers",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-06 13:59:47"
     }
   ]
 }
