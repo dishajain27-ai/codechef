@@ -1,5 +1,5 @@
 {
-  "total_solved": 137,
+  "total_solved": 139,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -137,7 +137,9 @@
     "DISCUS",
     "MVR",
     "FAVOURITENUM",
-    "PARTY2"
+    "PARTY2",
+    "INTRDSGN",
+    "NEARESTEXIT"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1104,6 +1106,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-06 17:48:41"
+    },
+    {
+      "code": "INTRDSGN",
+      "name": "Interior Design",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-07 16:23:47"
+    },
+    {
+      "code": "NEARESTEXIT",
+      "name": "Nearest Exit",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-07 16:26:11"
     }
   ]
 }
