@@ -1,5 +1,5 @@
 {
-  "total_solved": 139,
+  "total_solved": 140,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -139,7 +139,8 @@
     "FAVOURITENUM",
     "PARTY2",
     "INTRDSGN",
-    "NEARESTEXIT"
+    "NEARESTEXIT",
+    "LAPIN"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1120,6 +1121,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-07 16:26:11"
+    },
+    {
+      "code": "LAPIN",
+      "name": "Lapindromes",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-07 22:45:23"
     }
   ]
 }
