@@ -1,5 +1,5 @@
 {
-  "total_solved": 140,
+  "total_solved": 142,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -140,7 +140,9 @@
     "PARTY2",
     "INTRDSGN",
     "NEARESTEXIT",
-    "LAPIN"
+    "LAPIN",
+    "DIFFSUM",
+    "INSURANCE"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1128,6 +1130,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-07 22:45:23"
+    },
+    {
+      "code": "DIFFSUM",
+      "name": "Sum OR Difference",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-08 03:14:07"
+    },
+    {
+      "code": "INSURANCE",
+      "name": "Insurance",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-08 03:16:07"
     }
   ]
 }
