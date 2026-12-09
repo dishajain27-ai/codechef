@@ -1,5 +1,5 @@
 {
-  "total_solved": 142,
+  "total_solved": 143,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -142,7 +142,8 @@
     "NEARESTEXIT",
     "LAPIN",
     "DIFFSUM",
-    "INSURANCE"
+    "INSURANCE",
+    "REACH_HOME"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1144,6 +1145,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-08 03:16:07"
+    },
+    {
+      "code": "REACH_HOME",
+      "name": "Reach Home",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-09 00:22:27"
     }
   ]
 }
