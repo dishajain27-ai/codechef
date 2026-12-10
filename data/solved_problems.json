@@ -1,5 +1,5 @@
 {
-  "total_solved": 143,
+  "total_solved": 145,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -143,7 +143,9 @@
     "LAPIN",
     "DIFFSUM",
     "INSURANCE",
-    "REACH_HOME"
+    "REACH_HOME",
+    "AIRINDEX",
+    "KNGTOR"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1152,6 +1154,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-09 00:22:27"
+    },
+    {
+      "code": "AIRINDEX",
+      "name": "Air Quality Index",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-10 00:00:46"
+    },
+    {
+      "code": "KNGTOR",
+      "name": "Tour of King",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-10 00:03:40"
     }
   ]
 }
