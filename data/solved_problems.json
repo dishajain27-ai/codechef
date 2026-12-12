@@ -1,5 +1,5 @@
 {
-  "total_solved": 148,
+  "total_solved": 149,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -148,7 +148,8 @@
     "KNGTOR",
     "BNE_APT",
     "NETFLIX",
-    "CANDYSTORE"
+    "CANDYSTORE",
+    "CREDS"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1192,6 +1193,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-11 02:35:06"
+    },
+    {
+      "code": "CREDS",
+      "name": "Number of Credits",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-12 02:23:50"
     }
   ]
 }
