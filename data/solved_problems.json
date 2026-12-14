@@ -1,5 +1,5 @@
 {
-  "total_solved": 150,
+  "total_solved": 151,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -150,7 +150,8 @@
     "NETFLIX",
     "CANDYSTORE",
     "CREDS",
-    "CHEAPFOOD"
+    "CHEAPFOOD",
+    "TYRE"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1208,6 +1209,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-13 01:06:14"
+    },
+    {
+      "code": "TYRE",
+      "name": "Tyre problem",
+      "status": "Accepted",
+      "attempts": 3,
+      "time": "2026-12-14 00:48:34"
     }
   ]
 }
