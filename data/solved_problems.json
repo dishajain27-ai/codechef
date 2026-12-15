@@ -1,5 +1,5 @@
 {
-  "total_solved": 151,
+  "total_solved": 153,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -151,7 +151,9 @@
     "CANDYSTORE",
     "CREDS",
     "CHEAPFOOD",
-    "TYRE"
+    "TYRE",
+    "CANDYDIST",
+    "ACTEMP"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1216,6 +1218,20 @@
       "status": "Accepted",
       "attempts": 3,
       "time": "2026-12-14 00:48:34"
+    },
+    {
+      "code": "CANDYDIST",
+      "name": "Candy Distribution",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-15 06:31:19"
+    },
+    {
+      "code": "ACTEMP",
+      "name": "Air Conditioner Temperature",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-15 06:34:29"
     }
   ]
 }
