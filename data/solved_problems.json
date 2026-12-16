@@ -1,5 +1,5 @@
 {
-  "total_solved": 153,
+  "total_solved": 154,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -153,7 +153,8 @@
     "CHEAPFOOD",
     "TYRE",
     "CANDYDIST",
-    "ACTEMP"
+    "ACTEMP",
+    "FINE"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1232,6 +1233,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-15 06:34:29"
+    },
+    {
+      "code": "FINE",
+      "name": "Overspeeding Fine",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-16 00:47:40"
     }
   ]
 }
