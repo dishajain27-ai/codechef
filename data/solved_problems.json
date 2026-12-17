@@ -1,5 +1,5 @@
 {
-  "total_solved": 154,
+  "total_solved": 155,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -154,7 +154,8 @@
     "TYRE",
     "CANDYDIST",
     "ACTEMP",
-    "FINE"
+    "FINE",
+    "BROKENPHONE"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1240,6 +1241,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-16 00:47:40"
+    },
+    {
+      "code": "BROKENPHONE",
+      "name": "Broken Phone",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-17 11:18:00"
     }
   ]
 }
