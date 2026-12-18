@@ -1,5 +1,5 @@
 {
-  "total_solved": 155,
+  "total_solved": 156,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -155,7 +155,8 @@
     "CANDYDIST",
     "ACTEMP",
     "FINE",
-    "BROKENPHONE"
+    "BROKENPHONE",
+    "MINCOINSREQ"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1248,6 +1249,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-17 11:18:00"
+    },
+    {
+      "code": "MINCOINSREQ",
+      "name": "Minimum Coins",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-18 10:50:52"
     }
   ]
 }
