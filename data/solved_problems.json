@@ -1,5 +1,5 @@
 {
-  "total_solved": 157,
+  "total_solved": 159,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -157,7 +157,9 @@
     "FINE",
     "BROKENPHONE",
     "MINCOINSREQ",
-    "FLOW008"
+    "FLOW008",
+    "RECENTCONT",
+    "COUGAME"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1264,6 +1266,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-18 15:43:52"
+    },
+    {
+      "code": "RECENTCONT",
+      "name": "Recent contest problems",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-19 10:21:08"
+    },
+    {
+      "code": "COUGAME",
+      "name": "Couple Game",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-19 10:23:59"
     }
   ]
 }
