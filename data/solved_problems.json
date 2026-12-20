@@ -1,5 +1,5 @@
 {
-  "total_solved": 159,
+  "total_solved": 161,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -159,7 +159,9 @@
     "MINCOINSREQ",
     "FLOW008",
     "RECENTCONT",
-    "COUGAME"
+    "COUGAME",
+    "BOBBANK",
+    "XJUMP"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1280,6 +1282,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-19 10:23:59"
+    },
+    {
+      "code": "BOBBANK",
+      "name": "Bob at the Bank",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-20 10:26:46"
+    },
+    {
+      "code": "XJUMP",
+      "name": "X Jumps",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-20 10:29:32"
     }
   ]
 }
