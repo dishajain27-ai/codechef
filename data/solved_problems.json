@@ -1,5 +1,5 @@
 {
-  "total_solved": 161,
+  "total_solved": 162,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -161,7 +161,8 @@
     "RECENTCONT",
     "COUGAME",
     "BOBBANK",
-    "XJUMP"
+    "XJUMP",
+    "MINCARS"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1296,6 +1297,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-20 10:29:32"
+    },
+    {
+      "code": "MINCARS",
+      "name": "Minimum Cars required",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-21 12:23:02"
     }
   ]
 }
