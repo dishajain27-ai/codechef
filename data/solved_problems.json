@@ -1,5 +1,5 @@
 {
-  "total_solved": 166,
+  "total_solved": 167,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -166,7 +166,8 @@
     "MOVIE2X",
     "MONOPOLY2",
     "CHRISTGREET",
-    "TFPAPER"
+    "TFPAPER",
+    "COMPLEXITY"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1336,6 +1337,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-23 16:30:41"
+    },
+    {
+      "code": "COMPLEXITY",
+      "name": "Time Complexity",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-23 19:43:49"
     }
   ]
 }
