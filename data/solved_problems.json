@@ -1,5 +1,5 @@
 {
-  "total_solved": 167,
+  "total_solved": 168,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -167,7 +167,8 @@
     "MONOPOLY2",
     "CHRISTGREET",
     "TFPAPER",
-    "COMPLEXITY"
+    "COMPLEXITY",
+    "NIBBLE"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1344,6 +1345,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-23 19:43:49"
+    },
+    {
+      "code": "NIBBLE",
+      "name": "Good Program",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-24 11:58:25"
     }
   ]
 }
