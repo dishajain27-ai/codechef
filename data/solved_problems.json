@@ -1,5 +1,5 @@
 {
-  "total_solved": 170,
+  "total_solved": 172,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -170,7 +170,9 @@
     "COMPLEXITY",
     "NIBBLE",
     "DOLL",
-    "RATINGINPRAC"
+    "RATINGINPRAC",
+    "DNASTORAGE",
+    "TCKTFINE"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1368,6 +1370,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-25 11:53:54"
+    },
+    {
+      "code": "DNASTORAGE",
+      "name": "DNA Storage",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-25 16:30:27"
+    },
+    {
+      "code": "TCKTFINE",
+      "name": "Ticket Fine",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-25 16:32:04"
     }
   ]
 }
