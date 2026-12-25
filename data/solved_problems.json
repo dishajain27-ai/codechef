@@ -1,5 +1,5 @@
 {
-  "total_solved": 168,
+  "total_solved": 170,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -168,7 +168,9 @@
     "CHRISTGREET",
     "TFPAPER",
     "COMPLEXITY",
-    "NIBBLE"
+    "NIBBLE",
+    "DOLL",
+    "RATINGINPRAC"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1352,6 +1354,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-24 11:58:25"
+    },
+    {
+      "code": "DOLL",
+      "name": "Red Light, Green Light",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-25 11:50:52"
+    },
+    {
+      "code": "RATINGINPRAC",
+      "name": "Difficulty Rating Order",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-25 11:53:54"
     }
   ]
 }
