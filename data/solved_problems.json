@@ -1,5 +1,5 @@
 {
-  "total_solved": 174,
+  "total_solved": 176,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -174,7 +174,9 @@
     "DNASTORAGE",
     "TCKTFINE",
     "FINDSHOES",
-    "LASTLEVELS"
+    "LASTLEVELS",
+    "INVESTMENT",
+    "FCTRL"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1400,6 +1402,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-26 11:21:16"
+    },
+    {
+      "code": "INVESTMENT",
+      "name": "Good Investment or Not",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-26 15:40:26"
+    },
+    {
+      "code": "FCTRL",
+      "name": "Factorial",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-26 15:42:57"
     }
   ]
 }
