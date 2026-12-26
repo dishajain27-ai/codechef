@@ -1,5 +1,5 @@
 {
-  "total_solved": 176,
+  "total_solved": 177,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -176,7 +176,8 @@
     "FINDSHOES",
     "LASTLEVELS",
     "INVESTMENT",
-    "FCTRL"
+    "FCTRL",
+    "BUDGET_"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1416,6 +1417,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-26 15:42:57"
+    },
+    {
+      "code": "BUDGET_",
+      "name": "Monthly Budget",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-26 18:27:45"
     }
   ]
 }
