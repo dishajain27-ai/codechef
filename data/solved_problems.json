@@ -1,5 +1,5 @@
 {
-  "total_solved": 172,
+  "total_solved": 174,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -172,7 +172,9 @@
     "DOLL",
     "RATINGINPRAC",
     "DNASTORAGE",
-    "TCKTFINE"
+    "TCKTFINE",
+    "FINDSHOES",
+    "LASTLEVELS"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1384,6 +1386,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-25 16:32:04"
+    },
+    {
+      "code": "FINDSHOES",
+      "name": "Finding Shoes",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-26 11:19:14"
+    },
+    {
+      "code": "LASTLEVELS",
+      "name": "The Last Levels",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-26 11:21:16"
     }
   ]
 }
