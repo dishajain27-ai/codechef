@@ -1,5 +1,5 @@
 {
-  "total_solved": 180,
+  "total_solved": 182,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -180,7 +180,9 @@
     "BUDGET_",
     "WGHTS",
     "TRAVELFAST",
-    "PARLIAMENT"
+    "PARLIAMENT",
+    "HAPPYSTR",
+    "ELECTN"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1448,6 +1450,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-27 16:02:50"
+    },
+    {
+      "code": "HAPPYSTR",
+      "name": "Chef and Happy String ",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-27 18:38:00"
+    },
+    {
+      "code": "ELECTN",
+      "name": "Elections in Chefland",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-27 18:40:25"
     }
   ]
 }
