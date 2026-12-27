@@ -1,5 +1,5 @@
 {
-  "total_solved": 177,
+  "total_solved": 179,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -177,7 +177,9 @@
     "LASTLEVELS",
     "INVESTMENT",
     "FCTRL",
-    "BUDGET_"
+    "BUDGET_",
+    "WGHTS",
+    "TRAVELFAST"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1424,6 +1426,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-26 18:27:45"
+    },
+    {
+      "code": "WGHTS",
+      "name": "Weights",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-27 11:30:24"
+    },
+    {
+      "code": "TRAVELFAST",
+      "name": "Car or Bike",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-27 11:32:07"
     }
   ]
 }
