@@ -1,5 +1,5 @@
 {
-  "total_solved": 185,
+  "total_solved": 186,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -185,7 +185,8 @@
     "ELECTN",
     "TABLETS",
     "KITCHENSPICE",
-    "CHEFSCORE"
+    "CHEFSCORE",
+    "EQUALDIST"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1488,6 +1489,13 @@
       "status": "Accepted",
       "attempts": 2,
       "time": "2026-12-29 01:19:16"
+    },
+    {
+      "code": "EQUALDIST",
+      "name": "Equal Distribution",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-29 13:09:10"
     }
   ]
 }
