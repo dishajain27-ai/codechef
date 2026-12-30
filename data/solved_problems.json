@@ -1,5 +1,5 @@
 {
-  "total_solved": 187,
+  "total_solved": 188,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -187,7 +187,8 @@
     "KITCHENSPICE",
     "CHEFSCORE",
     "EQUALDIST",
-    "NUM239"
+    "NUM239",
+    "MONOPOLY"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1504,6 +1505,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-29 17:09:54"
+    },
+    {
+      "code": "MONOPOLY",
+      "name": "Monopoly in Chefland",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-30 12:19:50"
     }
   ]
 }
