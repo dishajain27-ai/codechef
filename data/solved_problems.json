@@ -1,5 +1,5 @@
 {
-  "total_solved": 188,
+  "total_solved": 190,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -188,7 +188,9 @@
     "CHEFSCORE",
     "EQUALDIST",
     "NUM239",
-    "MONOPOLY"
+    "MONOPOLY",
+    "SST",
+    "QUALIFY"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1512,6 +1514,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-30 12:19:50"
+    },
+    {
+      "code": "SST",
+      "name": "Sasta Shark Tank",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-30 16:58:13"
+    },
+    {
+      "code": "QUALIFY",
+      "name": "Qualify the round",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-30 17:00:17"
     }
   ]
 }
