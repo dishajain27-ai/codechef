@@ -1,5 +1,5 @@
 {
-  "total_solved": 190,
+  "total_solved": 192,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -190,7 +190,9 @@
     "NUM239",
     "MONOPOLY",
     "SST",
-    "QUALIFY"
+    "QUALIFY",
+    "DOREWARD",
+    "OCTATHON"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1528,6 +1530,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-30 17:00:17"
+    },
+    {
+      "code": "DOREWARD",
+      "name": "Donation Rewards",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-31 12:45:03"
+    },
+    {
+      "code": "OCTATHON",
+      "name": "October Marathon",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-31 12:46:51"
     }
   ]
 }
