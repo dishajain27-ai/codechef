@@ -1,5 +1,5 @@
 {
-  "total_solved": 192,
+  "total_solved": 193,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -192,7 +192,8 @@
     "SST",
     "QUALIFY",
     "DOREWARD",
-    "OCTATHON"
+    "OCTATHON",
+    "ASSIGNMNT"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1544,6 +1545,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-31 12:46:51"
+    },
+    {
+      "code": "ASSIGNMNT",
+      "name": "Pending Assignments",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-31 17:07:45"
     }
   ]
 }
