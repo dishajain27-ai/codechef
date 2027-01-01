@@ -1,5 +1,5 @@
 {
-  "total_solved": 193,
+  "total_solved": 194,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -193,7 +193,8 @@
     "QUALIFY",
     "DOREWARD",
     "OCTATHON",
-    "ASSIGNMNT"
+    "ASSIGNMNT",
+    "PROINC"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1552,6 +1553,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-31 17:07:45"
+    },
+    {
+      "code": "PROINC",
+      "name": "Profit Increment",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2027-01-01 13:16:15"
     }
   ]
 }
