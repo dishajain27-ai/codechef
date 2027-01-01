@@ -1,5 +1,5 @@
 {
-  "total_solved": 195,
+  "total_solved": 196,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -195,7 +195,8 @@
     "OCTATHON",
     "ASSIGNMNT",
     "PROINC",
-    "MAXTASTE"
+    "MAXTASTE",
+    "MINCOINS"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1568,6 +1569,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2027-01-01 17:17:18"
+    },
+    {
+      "code": "MINCOINS",
+      "name": "Minimum number of coins",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2027-01-01 21:02:05"
     }
   ]
 }
