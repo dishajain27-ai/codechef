@@ -1,5 +1,5 @@
 {
-  "total_solved": 194,
+  "total_solved": 195,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -194,7 +194,8 @@
     "DOREWARD",
     "OCTATHON",
     "ASSIGNMNT",
-    "PROINC"
+    "PROINC",
+    "MAXTASTE"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1560,6 +1561,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2027-01-01 13:16:15"
+    },
+    {
+      "code": "MAXTASTE",
+      "name": "Maximise the Tastiness",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2027-01-01 17:17:18"
     }
   ]
 }
