@@ -1,5 +1,5 @@
 {
-  "total_solved": 196,
+  "total_solved": 197,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -196,7 +196,8 @@
     "ASSIGNMNT",
     "PROINC",
     "MAXTASTE",
-    "MINCOINS"
+    "MINCOINS",
+    "PODIUM"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1576,6 +1577,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2027-01-01 21:02:05"
+    },
+    {
+      "code": "PODIUM",
+      "name": "Podium Finish",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2027-01-02 11:47:34"
     }
   ]
 }
